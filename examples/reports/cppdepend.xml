@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+  <Violations>
+    <Violation RuleId="AvoidMethodsWithTooManyPaths" Severity="High">
+      <File Path="src/parser.c" Line="8"/>
+      <Description>Function parse_request mixes allocation, synchronization, and formatting in a single path.</Description>
+      <Element FullName="parse_request"/>
+    </Violation>
+  </Violations>
+</Root>

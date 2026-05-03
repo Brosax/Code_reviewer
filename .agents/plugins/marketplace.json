@@ -1,0 +1,16 @@
+{
+  "name": "local-coding-plugins",
+  "owner": {
+    "name": "Local Workspace"
+  },
+  "plugins": [
+    {
+      "name": "code-review-assistant",
+      "source": "./.",
+      "description": "Aggregate static-analysis reports and drive Codex or Claude Code review workflows for C/C++ projects."
+    }
+  ],
+  "metadata": {
+    "description": "Local marketplace for the Code Review Assistant plugin."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "checkerName": "RESOURCE_LEAK",
+      "type": "Resource leak",
+      "severity": "high",
+      "subcategory": "memory",
+      "functionDisplayName": "parse_request",
+      "displayImpact": "Allocated memory may leak when the function returns.",
+      "mainEvent": {
+        "filePathname": "src/parser.c",
+        "lineNumber": 10
+      }
+    },
+    {
+      "checkerName": "LOCK",
+      "type": "Missing unlock",
+      "severity": "medium",
+      "subcategory": "concurrency",
+      "functionDisplayName": "parse_request",
+      "displayImpact": "Mutex acquisition is not followed by a visible unlock on the main path.",
+      "mainEvent": {
+        "filePathname": "src/parser.c",
+        "lineNumber": 12
+      }
+    }
+  ]
+}

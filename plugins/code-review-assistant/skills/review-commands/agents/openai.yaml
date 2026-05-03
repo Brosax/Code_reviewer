@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Commands"
+  short_description: "Run /code-review-assistant:code_analysis or config-driven pipeline commands"
+  default_prompt: "Use $review-commands when the user wants to run /code-review-assistant:code_analysis <path> or operate the local code review pipeline."

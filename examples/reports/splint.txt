@@ -1,0 +1,2 @@
+src/parser.c:10:5: Fresh storage ptr not released before return
+src/parser.c:12:5: Function acquires parser_lock without a guaranteed release path

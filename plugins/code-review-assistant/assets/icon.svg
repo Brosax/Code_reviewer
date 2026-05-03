@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Code Review Assistant icon">
+  <rect width="128" height="128" rx="28" fill="#0F766E"/>
+  <path d="M35 37h58a8 8 0 0 1 8 8v38a8 8 0 0 1-8 8H59l-16 12v-12H35a8 8 0 0 1-8-8V45a8 8 0 0 1 8-8Z" fill="#E6FFFB"/>
+  <path d="m48 71 9 9 24-26" fill="none" stroke="#0F766E" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+</svg>

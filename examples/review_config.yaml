@@ -1,0 +1,44 @@
+project:
+  root: ./sample_project
+  language: c_cpp
+  build_info:
+  project_info: ./project_info.md
+
+tools:
+  cppcheck:
+    enabled: true
+    mode: import
+    report_path: ./reports/cppcheck.xml
+  flawfinder:
+    enabled: true
+    mode: import
+    report_path: ./reports/flawfinder.txt
+  splint:
+    enabled: true
+    mode: import
+    report_path: ./reports/splint.txt
+  cppdepend:
+    enabled: true
+    mode: import
+    report_path: ./reports/cppdepend.xml
+  coverity:
+    enabled: true
+    mode: import
+    report_path: ./reports/coverity.json
+
+reference_docs:
+  first_review:
+    initial_prompt_docx: ../sesip source/Initial prompt.docx
+    false_positive_prompt_docx: ../sesip source/False positives prompt.docx
+    sesip_test_plan_pdf: ../sesip source/NXP_AW692-AVA_TP_v1.1.pdf
+
+ai:
+  provider: codex
+  model: codex-hosted
+  chunk_size: 120
+  blind_review_rounds: 2
+  temperature: 0.1
+  max_tokens: 4000
+
+output:
+  dir: ./review-output

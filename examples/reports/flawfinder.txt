@@ -1,0 +1,2 @@
+src/parser.c:13: [4] (buffer) strcpy: Does not check for buffer overflows when copying input.
+src/parser.c:18: [4] (buffer) sprintf: Does not check for buffer overflows in formatted output.

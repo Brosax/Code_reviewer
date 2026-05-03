@@ -1,0 +1,46 @@
+{
+  "name": "code-review-assistant",
+  "version": "0.1.0",
+  "description": "Aggregate static-analysis reports and drive Codex or Claude Code review workflows for C/C++ projects.",
+  "author": {
+    "name": "Local Workspace",
+    "email": "maintainer@example.com",
+    "url": "https://example.com/code-review-assistant"
+  },
+  "homepage": "https://example.com/code-review-assistant",
+  "repository": "https://example.com/code-review-assistant/repository",
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "static-analysis",
+    "codex",
+    "claude-code",
+    "c-cpp"
+  ],
+  "commands": "./plugins/code-review-assistant/commands",
+  "skills": "./plugins/code-review-assistant/skills",
+  "interface": {
+    "displayName": "Code Review Assistant",
+    "shortDescription": "Run the review pipeline and coordinate Codex or Claude Code analysis",
+    "longDescription": "Use Code Review Assistant to run flawfinder-first review workflows, generate prompt packs for Codex or Claude Code, merge AI review results, and export final code-review reports.",
+    "developerName": "Local Workspace",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://example.com/code-review-assistant",
+    "privacyPolicyURL": "https://example.com/privacy",
+    "termsOfServiceURL": "https://example.com/terms",
+    "defaultPrompt": [
+      "Run /code-review-assistant:code_analysis <path-to-source> and summarize the generated artifacts.",
+      "Prepare Codex prompt packs for first-pass, source recheck, and blind review.",
+      "Merge imported AI review results into a final code review report."
+    ],
+    "brandColor": "#0F766E",
+    "composerIcon": "./plugins/code-review-assistant/assets/icon.svg",
+    "logo": "./plugins/code-review-assistant/assets/logo.svg",
+    "screenshots": []
+  }
+}

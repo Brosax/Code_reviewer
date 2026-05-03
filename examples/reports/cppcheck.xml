@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+  <errors>
+    <error id="nullPointer" severity="error" msg="Possible null pointer dereference" verbose="Pointer 'input' can be null before strcpy call.">
+      <location file="src/parser.c" line="13"/>
+    </error>
+    <error id="memleak" severity="warning" msg="Memory leak: ptr" verbose="Memory allocated for ptr is not released on all paths.">
+      <location file="src/parser.c" line="10"/>
+    </error>
+  </errors>
+</results>
